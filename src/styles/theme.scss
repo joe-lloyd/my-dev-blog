@@ -1020,7 +1020,7 @@ video {
   }
 
   // The rule above outranks the spacing every block gets, so paragraphs need their own.
-  > p + p {
+  > :is(p, ul, ol, div, blockquote, table) + p {
     margin-top: 1.25em;
   }
 
@@ -1107,6 +1107,15 @@ video {
     color: $dragon-cyan;
   }
 
+  // A table with more columns than a phone has room for scrolls on its own.
+  .table-scroll {
+    overflow-x: auto;
+
+    table {
+      min-width: 36rem;
+    }
+  }
+
   // Inline code and blocks. Prism classes below.
   code {
     font-family: $font-mono;
@@ -1152,21 +1161,6 @@ video {
     line-height: 1.6;
     color: $term-ink;
     text-shadow: none;
-  }
-
-  // Plain text, such as a guide with ASCII maps: lines close enough for a drawing to join up,
-  // and no ligatures, which would pull its slashes together.
-  .gatsby-highlight[data-language="text"] {
-    &::before {
-      content: none;
-    }
-
-    pre,
-    code {
-      font-size: clamp(0.65rem, 1.6vw, 0.875rem);
-      line-height: 1.25;
-      font-variant-ligatures: none;
-    }
   }
 }
 
