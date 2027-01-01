@@ -1019,6 +1019,11 @@ video {
     margin: 0;
   }
 
+  // The rule above outranks the spacing every block gets, so paragraphs need their own.
+  > p + p {
+    margin-top: 1.25em;
+  }
+
   a {
     color: $dragon-cyan;
     text-decoration: underline;
@@ -1147,6 +1152,21 @@ video {
     line-height: 1.6;
     color: $term-ink;
     text-shadow: none;
+  }
+
+  // Plain text, such as a guide with ASCII maps: lines close enough for a drawing to join up,
+  // and no ligatures, which would pull its slashes together.
+  .gatsby-highlight[data-language="text"] {
+    &::before {
+      content: none;
+    }
+
+    pre,
+    code {
+      font-size: clamp(0.65rem, 1.6vw, 0.875rem);
+      line-height: 1.25;
+      font-variant-ligatures: none;
+    }
   }
 }
 
