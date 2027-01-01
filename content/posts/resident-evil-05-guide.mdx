@@ -1,0 +1,750 @@
+---
+title: "Resident Evil 0.5 guide: the old school walkthrough"
+author: "Joe"
+date: "2027-01-02"
+slug: "/resident-evil-05-guide"
+excerpt: "A full walkthrough for Resident Evil 0.5: Rebecca's Day, in plain text with ASCII maps, the way guides used to be."
+featuredImage: ../images/thumbnails/resident-evil-05-guide.png
+tags: ["resident evil", "modding", "games", "walkthrough"]
+seoTitle: "Resident Evil 0.5: Rebecca's Day walkthrough, maps and item locations"
+seoDescription: "Complete text walkthrough for the Resident Evil 0.5: Rebecca's Day mod: every key item, puzzle answer, safe code, breaker order, herb, clip, file and map."
+published: true
+videoId: ""
+gistLink: ""
+gitHubLink: "https://github.com/joe-lloyd/resident-evil-pc-decomp"
+---
+
+Before wikis and ten-minute videos with a sponsor in the middle, you got stuck and you printed out a text file. Somebody had typed the whole thing by hand and drawn the maps in slashes. Those people were heroes.
+
+So [Resident Evil 0.5](/resident-evil-05) gets one too. It's all below, or you can take <a href="/guides/resident-evil-0.5-guide.txt" target="_blank" rel="noreferrer">the plain text file</a>, which is the real thing.
+
+**It spoils every puzzle.** It doesn't spoil the last two big scenes.
+
+- [Before you play](#play)
+- [The story so far](#stry)
+- [Weapons and healing](#weap)
+- [The things that bite](#bite)
+- [Part 1. Off the mountain top](#wlk1)
+- [Part 2. Woods and logging camp](#wlk2)
+- [Part 3. Tower, generator and breakers](#wlk3)
+- [Part 4. Quarry, mine and summit](#wlk4)
+- [Part 5. Down into the valley](#wlk5)
+- [Part 6. The estate and the mansion](#wlk6)
+- [Puzzle answers](#answ)
+- [Item lists](#item)
+- [Save rooms](#save)
+- [Shortcuts and other ways](#cuts)
+- [The shotgun day](#shot)
+- [Questions](#ques)
+- [Credits and legal](#legl)
+
+```text
+    ____  ___________ ________  _______   ________   _______    ________
+   / __ \/ ____/ ___//  _/ __ \/ ____/ | / /_  __/  / ____/ |  / /  _/ /
+  / /_/ / __/  \__ \ / // / / / __/ /  |/ / / /    / __/  | | / // // /
+ / _, _/ /___ ___/ // // /_/ / /___/ /|  / / /    / /___  | |/ // // /___
+/_/ |_/_____//____/___/_____/_____/_/ |_/ /_/    /_____/  |___/___/_____/
+                               ___    ____
+                              / _ \  / __/
+                             / // / /__ \
+                             \___(_)____/
+
+                     R E B E C C A ' S     D A Y
+                          "Billy is gone."
+
+                     FAQ / WALKTHROUGH, version 1.0
+                         by Joe Lloyd, 2027
+            For the PC fan campaign, public beta. Plain ASCII.
+                 Best read in a fixed-width font at 2 am.
+```
+
+<h2 id="play">Before you play</h2>
+
+```text
+  This is a mod. You need your own copy of Resident Evil for PC, the USA
+  version that GOG sells. Chris's and Jill's games are left alone.
+  New Game, then pick the third card. That's Rebecca.
+
+  CONTROLS (keyboard defaults, all of them can be changed in OPTIONS)
+
+    Up / Down ........... walk forward / back up
+    Left / Right ........ turn on the spot
+    V or Ctrl ........... hold to run, also cancel
+    C, Enter or Space ... action: open, examine, pick up, fire
+    X ................... hold to aim, then press action to fire
+    Z ................... inventory, map and files
+    A ................... options
+
+  Xbox pads work too. Yes, it's tank controls. You'll be fine.
+
+  FIVE RULES FOR STAYING ALIVE
+
+    1. She has SIX item slots and the Beretta and knife fill two. Put the
+       knife in the first item box you find.
+    2. All the item boxes share one store. What you leave in the cabin is
+       waiting for you in the mine.
+    3. To use an item, stand at the spot, open the inventory and choose
+       USE. Keys for doors turn by themselves when you try the door.
+    4. Maps and files take no slot. Pick up every one.
+    5. Press action on everything. She often says what you need and where
+       to find it.
+```
+
+<h2 id="stry">The story so far</h2>
+
+```text
+  24 July 1998, 5:40 in the morning. Resident Evil 0 has just ended.
+  Rebecca Chambers, 18, medic of S.T.A.R.S. Bravo Team, has said goodbye
+  to Billy Coen on a ridge in the Arklay Mountains. That night Chris
+  Redfield will find her in a save room in the Spencer mansion.
+
+  Nobody ever said what she did in between. This is that day.
+
+  PEOPLE YOU'LL HEAR FROM
+
+    Hal ............. Runs the gondola. He's in the mine, he's been bitten
+                      and he has the key you need.
+    Dana Whitlock ... Forest Service. She's out looking for her partner.
+```
+
+<h2 id="weap">Weapons and healing</h2>
+
+```text
+  BERETTA ..... 15 rounds loaded and no spares. Your gun for the day.
+  KNIFE ....... For the brave, or for people who ran out of bullets.
+
+  THE SUMS
+
+  There are 14 clips of 15 on the mountain, 5 loose rounds in the cellar
+  and the 15 you start with. That's 230 rounds if you find them all.
+  Shooting everything that moves costs more than that. So don't.
+
+  Full health is 88.
+
+  GREEN HERB ........... heals a third
+  RED HERB ............. nothing alone. Mix with green for a full heal
+  BLUE HERB ............ cures poison, and nothing else does
+  FIRST AID SPRAY ...... full heal
+
+  Poison comes from adders and spiders. It eats 2 health every four
+  seconds and stops at 1. It never kills you by itself, but the next crow
+  will. There are only six blue herbs, so carry one into the mine.
+```
+
+<h2 id="bite">The things that bite</h2>
+
+```text
+  "Hits" is the average number of Beretta shots to put one down.
+
+  +----------------+------+---------------------+-------------------------+
+  | Enemy          | Hits | What it does to you | What to do              |
+  +----------------+------+---------------------+-------------------------+
+  | Zombie, logger |  7   | 20 to 40 a bite     | Walk round him if the   |
+  |                |      |                     | room lets you. Mash the |
+  |                |      |                     | buttons if he grabs you |
+  | Cerberus       | 5-6  | 12 a bite           | Back to a wall, wait    |
+  |                |      |                     | for the jump, shoot     |
+  | Web spinner    |  5   | 10, can poison      | Shoot from far away     |
+  | Adder          | few  | 6, can poison       | Keep out of the grass.  |
+  |                |      |                     | Don't stop to shoot     |
+  | Crow           | n/a  | A peck              | Run. Never waste a clip |
+  +----------------+------+---------------------+-------------------------+
+
+  What you kill stays dead.
+
+  Good to know: in a room that opens with a scene, the enemies only turn
+  up on your NEXT visit. The woods are quiet the first time. They are not
+  quiet the second time.
+```
+
+<h2 id="wlk1">Part 1. Off the mountain top</h2>
+
+```text
+  MAP                       (ridge)
+                               |
+                        (mountain trail)
+                               |
+        (tool shed)--.         |        .--(cabin) SAVE
+                      \        |       /
+  forestry road <------(STATION YARD)----------> the woods
+                               |
+                       (gorge footbridge)
+                               |
+      line track <-----(GONDOLA STATION)--(booth) SAVE
+                         |           \
+                       (car)          '--> east path
+
+  THE RIDGE
+   Watch the scene. Take the path down.
+
+  MOUNTAIN TRAIL                                                  2 crows
+   Run past the crows.
+
+  STATION YARD
+   A pine lies across the trail south. The truck has a winch but its
+   handle is gone. She won't go west or into the woods yet. Go up the
+   porch steps into the cabin.
+
+  THE CABIN                                                     SAVE ROOM
+   [ ] First aid spray, on the table
+   [ ] Shed key, by the door
+   [ ] Ink ribbons, beside the typewriter
+   [ ] FILE: Ranger's logbook, on the desk
+   [ ] MAP:  Trail map, on the wall
+   Put the knife in the box at the end of the bunk.
+   Save now. Taking the shed key wakes something up.
+
+  STATION YARD                                                   1 Cerberus
+   You have 15 rounds and the dog takes about six. Keep the cabin wall at
+   your back and let it come to you. The shed is on the west side.
+
+  TOOL SHED
+   [ ] Winch crank
+   [ ] Jerrycan, empty. It looks useless. It's the hardest working item
+       in the game.
+
+  STATION YARD
+   Stand at the winch on the truck's bumper and USE the WINCH CRANK. The
+   pine drags clear. KEEP THE CRANK. It fits two more things.
+
+  GORGE FOOTBRIDGE                                                3 adders
+   Stay on the boards and keep moving.
+
+  GONDOLA STATION                                                 2 crows
+   [ ] Blue herb, by the south edge
+
+  OPERATOR'S BOOTH                                              SAVE ROOM
+   Take Hal's call, then read the duty board. The gondola needs:
+
+       1. power on the line     (generator, then the breakers)
+       2. a new drive cog       (Camp 4's workshop)
+       3. a new fuse F3         (the switch house)
+       4. Hal's key             (Hal, in the mine)
+
+   [ ] Handgun clip
+   [ ] Green herb
+   Pack for the camp: Beretta, clip, crank. Box the rest, the jerrycan
+   too. You'll take it out of another box later.
+```
+
+<h2 id="wlk2">Part 2. Woods and logging camp</h2>
+
+```text
+  MAP
+      SAVE                                 (flume) --> down to the
+    (office)  (bunkhouse)                     |        footbridge
+          \        |                       (pond)
+           \       |                          |
+  (mess)-----(CAMP YARD)------------------(sawmill)
+           /       |      \
+  (fuel depot)     |       (workshop)
+       |           |
+   skid road  (camp gate)
+       |           |
+   the tower       |
+                   |
+  yard--(woods)--(logging road)
+           |
+      (the hollow)
+
+  THE WOODS                            quiet, then 2 Cerberus next time
+   From the station yard go east, after the drag marks.
+   [ ] Handgun clip, in the north-east
+   [ ] Green herb, at the south side
+   Follow Dana north.
+
+  THE HOLLOW                           quiet, then 1 Cerberus next time
+   [ ] Ranger keys. You need a free slot. If you have none, come back.
+   You never need to come back here after that.
+
+  STATION YARD
+   The dogs are in the woods now, so be ready on the way through.
+   [ ] Bolt cutters, in the toolbox on the truck bed. They're there once
+       you walk into the yard with the ranger's keys.
+   They fit three locks: the fuel depot, the road gate and the workshop.
+   On this route you only need the first.
+   That's five slots full. Leave the last one empty for the camp.
+
+  LOGGING ROAD                                                    1 zombie
+   [ ] FILE: Quarantine notice, on the north-west side
+
+  CAMP GATE
+   [ ] Handgun clip
+   [ ] Green herb
+   [ ] MAP: Camp plan, on the notice board
+
+  CAMP YARD                                                      3 zombies
+   Everything is off this yard. You can walk round all three. If you want
+   the yard empty, ring the cookhouse bell on the west side. They all
+   shuffle into the mess hall, so get the office key BEFORE you ring it.
+   USE the BOLT CUTTERS on the fuel depot's gate in the south-west while
+   you're out here. Don't go in yet.
+
+  BUNKHOUSE                                                       1 zombie
+   [ ] FILE: Bunkhouse calendar, on the north wall. The safe stays shut
+       without it.
+   [ ] Handgun clip
+   [ ] Red herb
+
+  MESS HALL                                                      2 zombies
+   [ ] Office key, on the dead cook in the middle
+   [ ] Green herb, in the south-east corner
+
+  FOREMAN'S OFFICE                                              SAVE ROOM
+   [ ] Workshop key, from the safe. She works the date out from the
+       calendar: the payday that's ringed twice, 7-17-98.
+   [ ] Handgun clip
+   [ ] First aid spray
+   [ ] Ink ribbons
+   [ ] FILE: Foreman's letters
+   Box the bolt cutters and the ranger keys. Keep the crank. Save.
+
+  SAWMILL                                   2 zombies, 3 once it's running
+   [ ] Handgun clip
+   [ ] Green herb
+   Read the chalk board if you want the next bit explained. The way out is
+   in the south-east.
+
+  MILL POND                                                       1 zombie
+   Go up to the sluice in the north-west and USE the WINCH CRANK. The
+   water wheel turns, the wheel drives the dynamo, and the dynamo powers
+   the hoist in the workshop.
+   The flume up the path is running too. It's a one-way ride to the gorge
+   footbridge. Not now.
+
+  WORKSHOP
+   The key opens the padlock without any noise. Press action at the hoist
+   control on the east side. The logs lift off the crate.
+   [ ] DRIVE COG
+   [ ] Handgun clip
+   [ ] Red herb
+   Go back to the office, box the crank and save again.
+
+   Bag before the depot, with one slot free:
+       Beretta, clip, ranger keys, drive cog, jerrycan
+
+  FUEL DEPOT                                                      2 adders
+   USE the JERRYCAN at the tank. She sets it down full, so pick it up.
+   [ ] Diesel
+   [ ] Handgun clip
+   [ ] Green herb
+   [ ] Blue herb
+   Now lift the chain off the far gate. That's the skid road, and it drops
+   you right at the lookout tower. Don't walk back round.
+```
+
+<h2 id="wlk3">Part 3. Tower, generator and breakers</h2>
+
+```text
+  MAP
+              fuel depot
+                  |
+  (tower)--(tower foot)
+                  |
+             (washout)---chained gate---(forestry road)--> station yard
+                  |
+           (generator hut)
+                  |
+           (switch house)----(line track)----> gondola station
+
+  TOWER FOOT
+   [ ] Green herb, on the south side
+   The ranger keys open the stair.
+
+  TOWER STAIRS AND TOP                              2 crows, then 4 crows
+   [ ] SWITCH KEY, on the board by the door
+   [ ] Handgun clip
+   [ ] FILE: Walt's lookout log
+   Look at the wiring sketch. The feed comes in at the TOP station.
+
+  WASHOUT                          2 adders, and a Cerberus once it's loud
+   The generator hut is in the south-west.
+
+  GENERATOR HUT
+   [ ] Blue herb
+   USE the DIESEL on the tank. Lights on, and the gully gets a visitor.
+   [ ] Jerrycan. She sets the empty can down. TAKE IT. Forget it and you'll
+       be walking back here from the bottom of a mine.
+   The switch key opens the back door.
+
+  SWITCH HOUSE
+   Five breakers, one for each pylon. The pylons are numbered from the
+   valley up and the power comes in at the top, so throw them:
+
+                       5   4   3   2   1
+
+   Number 5 is at the south end of the row. A wrong one trips the lot and
+   costs you 12 health.
+   [ ] FUSES, on the shelf
+
+   SIDE TRIP: once the breakers are up the radio at the top of the tower
+   works. Dana is on it. It's a walk, but it's worth hearing.
+
+  LINE TRACK                                                      2 adders
+   Press action at the STAFF ONLY sign in the south-east. The gate opens
+   and you're back at the gondola station.
+
+  GONDOLA STATION
+   USE the DRIVE COG at the open gearbox in the south-west.
+
+  BOOTH
+   USE the FUSES at the fuse box. That's three of Hal's four jobs done.
+   Save and pack for the mine, with two slots free:
+
+       Beretta, clip, JERRYCAN, a blue herb
+```
+
+<h2 id="wlk4">Part 4. Quarry, mine and summit</h2>
+
+```text
+  MAP                                 (radio mast)
+                                            |
+                      (weather station)--(summit trail)
+                                            |
+                         SAVE           (mine lift)
+                     (mine office)          |
+                           |         (MINE JUNCTION)
+                           |         /      |
+                       (MINE TUNNEL)-'  (flooded gallery)
+                           |                |
+         (cottage)         |                '--> adit, back out to
+             |             |                     the east path
+  station--(east path)   (mine entrance)
+                  \       /
+                  (quarry)--(quarry office)
+
+  EAST PATH                                                       2 crows
+   Leave the gondola station by the south-east.
+
+  HAL'S COTTAGE
+   [ ] Quarry key, on the hook
+   [ ] Green herb
+   [ ] FILE: Hal's diary. Read this one.
+
+  THE QUARRY                                                     1 Cerberus
+   The office is in the south-west.
+
+  QUARRY OFFICE
+   [ ] DYNAMITE, at the foot of the locker
+   [ ] Handgun clip
+   [ ] Green herb
+   [ ] FILE: Quarry rosters
+
+  MINE ENTRANCE
+   USE the DYNAMITE at the blasting wire in the north-east. Boom.
+
+  MINE TUNNEL                                1 spider, 3 after the pumping
+   The mine office is the door in the north. Go there first.
+
+  MINE OFFICE                                                   SAVE ROOM
+   [ ] Blue herb
+   [ ] Ink ribbons
+   [ ] FILE: Mine map
+   [ ] MAP:  Mine survey
+   Save. This is the last quiet room for a while.
+
+  MINE JUNCTION                                                  2 spiders
+   [ ] Handgun clip
+   [ ] Blue herb
+   Don't touch the pump yet. Take the lift in the north first.
+
+  THE SUMMIT                                           optional, 3 crows
+   Press action at the cage controls to ride up. Weather station to the
+   west for the radio, radio mast to the north for the loot:
+   [ ] Handgun clip
+   [ ] First aid spray
+   [ ] Green herb
+   Ride back down.
+
+  MINE JUNCTION
+   Go to the pump on the east side and USE the JERRYCAN. It's the float.
+   Told you. The water drops and the gallery opens to the south.
+
+  FLOODED GALLERY
+   Two scenes. Keep a slot free for the second.
+   [ ] OPERATOR KEY, from Hal
+   [ ] Green herb, on the north side
+   Now go to the boards at the south-east end and press action. She kicks
+   them out. Don't go back through the tunnel, because draining the mine
+   has flushed out two more spiders.
+
+  BOOTH
+   USE the OPERATOR KEY at the key switch. Save.
+
+   STOP HERE. The gondola only goes down. Do anything you skipped now.
+   Then take all the ammunition and healing you can carry.
+
+   Board the car from the platform.
+```
+
+<h2 id="wlk5">Part 5. Down into the valley</h2>
+
+```text
+  MAP                       (pylon)
+                               |
+        (helicopter)----(VALLEY PATH)----(lower yard)--(lower station)
+                               |
+  SAVE (gardener's lodge)--(creek)
+                               |
+                         (estate wall)
+                               |
+                               v  the kennels
+
+  PYLON                                                           2 crows
+   Down the ladder. Don't hang about up there.
+
+  VALLEY PATH                                                    1 Cerberus
+   East first, then west, then south.
+
+  LOWER STATION                                    east, across the yard
+   [ ] Handgun clip
+   [ ] FILE: Lower station log
+   [ ] MAP:  Skyway map
+
+  THE HELICOPTER                                                     west
+   [ ] CROWBAR
+   [ ] Handgun clip
+   [ ] Green herb
+
+  THE CREEK                                                       2 adders
+   [ ] Green herb, on the near bank
+   USE the CROWBAR on the lodge door in the south-west.
+
+  GARDENER'S LODGE                                     THE LAST SAVE ROOM
+   [ ] GATE KEY
+   [ ] First aid spray
+   [ ] Red herb
+   [ ] Blue herb
+   [ ] Ink ribbons
+   [ ] FILE: Gardener's diary
+   [ ] MAP:  Grounds plan
+   Save here and pack: Beretta, clip, gate key, crowbar and one good heal.
+   You want two slots free once the gate key is gone.
+
+  ESTATE WALL                                                     2 crows
+   The gate key opens the back gate. Take a breath first.
+```
+
+<h2 id="wlk6">Part 6. The estate and the mansion</h2>
+
+```text
+  MAP        estate wall
+                  |
+             (KENNELS)---- meat hoist ----.
+                  |                       |
+            (back garden)--(garden shed)  |
+                  |                       |
+              coal chute                  |
+                  |                       |
+              (CELLAR)--------------------'
+               /     \
+     (under the floor) (wine store)
+              |
+         (save room)
+
+  THE KENNELS                                          3 Cerberus, angry
+   A scene, then three dogs and nowhere to hide. Don't fight them here.
+   Run south through the yard and into the garden.
+   [ ] Green herb, in the south-west, if you dare
+
+  BACK GARDEN                                                     1 zombie
+   Get into the shed in the north-east corner.
+
+  GARDEN SHED
+   [ ] CELLAR KEY
+   [ ] DOG MEAT
+
+   You have three ways into the cellar. Pick one.
+
+     THE QUIET WAY (best)
+       Go back to the kennels. Get to the one run that still has a good
+       gate, at the south end, and USE the DOG MEAT. She throws it in, the
+       pack goes after it and she bolts the gate. Then USE the CELLAR KEY
+       at the meat hoist in the south-east. No bullets spent.
+
+     THE LOUD WAY (fastest)
+       Skip the shed. USE the CROWBAR on the coal grate in the garden and
+       go down the chute. The noise brings two dogs, so don't hang about.
+
+     THE EXPENSIVE WAY
+       Shoot all three dogs, then use the cellar key at the hoist. That's
+       about 17 hits. You'll feel great and have no bullets.
+
+  THE CELLAR                                                      1 zombie
+   [ ] Handgun rounds, 5
+   Press action at the end of the rack in the west and she shoves it
+   aside. That's the way on.
+
+  WINE STORE                                                     optional
+   [ ] Green herb
+
+  UNDER THE FLOOR
+   Crawl to the far corner and climb the ladder.
+
+  THE SAVE ROOM
+   You know this room. Put the controller down and watch.
+```
+
+<h2 id="answ">Puzzle answers</h2>
+
+```text
+  Fallen pine ......... winch crank, at the truck's winch
+  Foreman's safe ...... 7-17-98. Take the bunkhouse calendar first
+  Mill and hoist ...... winch crank at the pond sluice, then the hoist
+  Diesel .............. jerrycan at the depot tank
+  Generator ........... diesel, and pick the empty can up again
+  Breakers ............ 5, 4, 3, 2, 1
+  Rockfall ............ dynamite, or the winch crank
+  Mine pump ........... empty jerrycan, with the generator running
+  Gondola ............. cog, fuses, line power, then Hal's key
+  Gardener's lodge .... crowbar
+  Kennels ............. dog meat at the good run, cellar key at the hoist
+  Cellar .............. push the rack
+```
+
+<h2 id="item">Item lists</h2>
+
+```text
+  HANDGUN CLIPS, 14 of them
+    Booth, woods, camp gate, bunkhouse, foreman's office, sawmill,
+    workshop, fuel depot, tower top, quarry office, mine junction, radio
+    mast, lower station, helicopter. Plus 5 loose rounds in the cellar.
+
+  GREEN HERBS, 15
+    Booth, woods, camp gate, mess hall, sawmill, fuel depot, tower foot,
+    cottage, quarry office, gallery, radio mast, helicopter, creek,
+    kennels, wine store.
+
+  BLUE HERBS, 6
+    Gondola station, fuel depot, generator hut, mine office, mine
+    junction, gardener's lodge.
+
+  RED HERBS, 3
+    Bunkhouse, workshop, gardener's lodge.
+
+  FIRST AID SPRAYS, 4
+    Cabin, foreman's office, radio mast, gardener's lodge.
+
+  FILES, 10
+    1. Ranger's logbook ......... cabin
+    2. Quarantine notice ........ logging road
+    3. Bunkhouse calendar ....... bunkhouse
+    4. Foreman's letters ........ foreman's office
+    5. Walt's lookout log ....... tower top
+    6. Hal's diary .............. cottage
+    7. Quarry rosters ........... quarry office
+    8. Mine map ................. mine office
+    9. Lower station log ........ lower station
+   10. Gardener's diary ......... gardener's lodge
+
+  MAPS, 6
+    Trail map (cabin), camp plan (camp gate), road map (forestry road),
+    mine survey (mine office), Skyway map (lower station), grounds plan
+    (gardener's lodge).
+
+    This route never goes down the forestry road. For the road map, walk
+    west from the station yard. Three crows, no other reason to go.
+```
+
+<h2 id="save">Save rooms</h2>
+
+```text
+  Five, and each has a typewriter and an item box.
+
+    The cabin ............... 3 ribbons
+    The booth ............... none
+    The foreman's office .... 3 ribbons
+    The mine office ......... 3 ribbons
+    The gardener's lodge .... 3 ribbons
+
+  That's 12 saves. No other room has ribbons.
+```
+
+<h2 id="cuts">Shortcuts and other ways</h2>
+
+```text
+  WORKSHOP
+   The bolt cutters open it too, so you can skip the bunkhouse, the mess
+   hall and the office. The padlock goes off like a gunshot and two more
+   loggers walk into the yard. Ring the bell first and they don't.
+
+  ROCKFALL
+   Hook the quarry crane's cable to the timbers and USE the WINCH CRANK.
+   No dynamite, so no cottage and no quarry office. A dog comes over
+   while you're at it.
+
+  LOG FLUME
+   Once the sluice is open you can ride from the top of the pond to the
+   gorge footbridge. One zombie waits at the top. Good if you forgot
+   something at the station.
+
+  ROAD GATE
+   The bolt cutters open the chained gate on the forestry road, from the
+   road side. Use it if you'd rather carry the diesel round by the yard.
+```
+
+<h2 id="shot">The shotgun day</h2>
+
+```text
+  Finish the day once and OPTIONS, then BONUS, has a new row: SHOTGUN.
+  Switch it on and start a NEW game.
+
+  The shotgun takes the Beretta's place, loaded with seven shells, and
+  every clip in this guide becomes a box of seven. The five loose rounds
+  in the cellar become three shells. Everything else is where it was.
+```
+
+<h2 id="ques">Questions</h2>
+
+```text
+  Q: Where's Rebecca on the character select?
+  A: Set the game to the USA region and Original mode in OPTIONS, then
+     restart it.
+
+  Q: She won't leave the station yard.
+  A: Take the shed key from the cabin first.
+
+  Q: The toolbox on the truck is locked.
+  A: Get the ranger's keys from the hollow and walk into the yard again.
+
+  Q: The safe won't open.
+  A: You don't have the calendar. It's in the bunkhouse.
+
+  Q: The hoist in the workshop is dead.
+  A: Open the sluice at the pond.
+
+  Q: The pump won't start.
+  A: It needs the generator running AND the empty jerrycan. The can is
+     back in the generator hut, isn't it.
+
+  Q: The meat hoist won't work.
+  A: Not while the dogs are loose. Pen them or shoot them.
+
+  Q: Can I save Hal? Can I save Dana?
+  A: I'm not answering that.
+
+  Q: I ran out of bullets.
+  A: It's a beta, and the balance is the part I'm least sure about. Tell
+     me the room, your health and what you were carrying. That's the most
+     useful bug report I can get.
+```
+
+<h2 id="legl">Credits and legal</h2>
+
+```text
+  VERSION 1.0, January 2027
+    First version. Written from the game's own room files and checked
+    against the public beta.
+
+  Resident Evil and everyone in it belong to Capcom. The mod and this
+  guide are unofficial fan work. No game data comes with either.
+
+  The mod runs on the Resident Evil PC decompilation by ecruells and
+  contributors. Cheers to everyone who ever typed a guide like this one
+  out by hand and drew the maps in slashes.
+
+  Host it, print it, staple it. Just leave my name on it and don't
+  charge for it.
+
+                                                        - END OF FILE -
+```

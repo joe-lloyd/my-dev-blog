@@ -1,0 +1,102 @@
+---
+title: "Resident Evil 0.5: I made the day Rebecca never talked about"
+author: "Joe"
+date: "2027-01-01"
+slug: "/resident-evil-05"
+excerpt: "A 58-room fan campaign for the 1997 PC version of Resident Evil, set between Zero and the mansion. What's in it, how it got made, and how much of it I typed."
+featuredImage: ../images/thumbnails/resident-evil-05.jpg
+tags: ["resident evil", "modding", "games", "ai"]
+seoTitle: "Resident Evil 0.5: Rebecca's Day, a fan campaign for the 1997 PC game"
+seoDescription: "Resident Evil 0.5: Rebecca's Day is a 58-room fan campaign for the original Resident Evil on PC. Here's the story, how the rooms are built in Blender, and how AI agents wrote most of the code."
+published: true
+videoId: ""
+gistLink: ""
+gitHubLink: "https://github.com/joe-lloyd/resident-evil-pc-decomp"
+---
+
+Resident Evil 0 ends at dawn on a mountain. Rebecca says goodbye to Billy and walks off towards a mansion in the trees. That same night, Chris finds her in a save room.
+
+So what did she do all day?
+
+Nobody ever said. It's a whole day, she's alone, and the mountain is full of dogs. So we made it. It's called **Resident Evil 0.5: Rebecca's Day**, and it's a full campaign that runs in front of the original 1997 PC game.
+
+![Bravo Team's helicopter in the forest at dusk, its engine still smoking.](../images/in-post/resident-evil-05/01-bravo-helicopter.jpg)
+
+## Billy is gone
+
+You start on the ridge at 5:40 in the morning with a Beretta and 15 bullets. The only way down is a gondola. The gondola is dead. It needs power, a new drive cog, a fuse and the operator's key, and the operator has locked himself in a flooded mine with a bite on his arm.
+
+Getting that thing moving is most of the game. Then you have to ride in it.
+
+![The gondola hanging at its station in the morning light.](../images/in-post/resident-evil-05/03-gondola-station.jpg)
+
+It's the old game all the way through. Fixed cameras, tank controls, six item slots, ink ribbons, and doors that take their time.
+
+- 58 rooms, which is exactly as many as the mansion's two floors
+- 255 camera angles, all new, and they move: lamps flicker, grass bends, water runs
+- 18 cutscenes, in subtitles
+- 10 documents, left behind by people having a much worse day than you
+- 18 key items, with models you can turn over in the inventory
+- Its own music and its own map screen
+
+Chris's and Jill's games are still there, untouched. Rebecca is a third card on the character select.
+
+![The character select with Rebecca's ID card beside Chris's and Jill's.](../images/in-post/resident-evil-05/14-character-select.jpg)
+
+## We threw the first one away
+
+The first version wasn't this at all. On 10 October the plan was a remix of Chris's game, chapter by chapter, with Rebecca walking through rooms you already know. A day later it was in the bin. If you're going to tell a story nobody has told, it should be in places nobody has seen.
+
+So every room is new, except the one you already know she ends up in. Each one is a Blender scene, and each scene is a Python script. Run it and you get the backgrounds, the depth of every pixel so Rebecca can walk behind a table, the floor she can stand on, the doors and the things she can look at. A builder turns that into the same room files the 1997 game reads.
+
+The first cabin came out with Rebecca as tall as the door. We measured her on screen, and it turns out she's 2,700 game units high, so a metre is about 1,700. After that the doors fit.
+
+![The logging camp's yard, with its timber stacks and huts.](../images/in-post/resident-evil-05/11-logging-camp.jpg)
+
+## Somebody did the hard part already
+
+None of this works without [ecruells' decompilation](https://github.com/ecruells/resident-evil-pc-decomp). That project rebuilt the original program as source code you can read and compile. It's a ridiculous amount of work, and it's the reason a room from a Blender script can have a 1996 zombie in it.
+
+Our fork adds a mode for Rebecca next to the normal game. Her rooms, music and maps sit in their own folder, and the game looks there first.
+
+That folder is also how we can share it. The campaign ships as a patch. It holds our own files, and for anything that builds on the original it says "copy these bytes from the player's copy". You bring Resident Evil, we bring the mountain. No Capcom data goes in the download.
+
+## A robot that plays Resident Evil
+
+You can't play through a campaign by hand every time you move a chair. So the game has a test mode. It reports where Rebecca is, what she's carrying and what's trying to eat her, and it takes button presses from a script.
+
+On top of that sits a player. It walks the whole day, picks up the items, works the puzzles and checks that every door goes where it should. It also looks for the stupid stuff, like a door that drops you inside a wall, or a camera that flickers between two angles when you stand on the line.
+
+What it can't do is tell you if the game is fair. It plays in god mode. So we did the sums with the numbers from the engine, and they were bad. A zombie takes about seven pistol hits. On the normal route you needed about 180 hits and the day had 125 bullets. Also, snakes and spiders can poison you, only a blue herb fixes that, and there wasn't one blue herb on the entire mountain.
+
+There are six now. You also get more bullets. You're welcome.
+
+![Rebecca aiming at a zombie logger in the bunkhouse.](../images/in-post/resident-evil-05/04-bunkhouse-fight.jpg)
+
+## Who wrote it?
+
+Mostly not me. Two years ago I wrote a post telling you to [be the pilot, not the co-pilot](/be-the-pilot-not-the-co-pilot), and I uninstalled Copilot because it was making me worse at my job. So this needs a straight answer.
+
+AI agents wrote most of the code: Claude Code and OpenAI Codex. That includes the Blender scripts that build the rooms, the room scripts, the music and much of the text. The music is written as code too, in [Strudel](https://strudel.cc), played on free instrument samples. No image, voice or music generator was used.
+
+What I did was decide. The story, the places, how it should look and feel, and what got thrown out. I'd look at a room, say what was wrong with it, and we'd go again. Some of those rooms went round a lot of times.
+
+The first commit was on 10 October. The last one before this beta was on Christmas week. So yeah, I've come a long way from uninstalling Copilot.
+
+![Dana Whitlock of the Forest Service, in the woods.](../images/in-post/resident-evil-05/07-dana.jpg)
+
+## Play it
+
+It's a public beta, and it's going up on Nexus Mods. You need:
+
+- your own copy of Resident Evil for PC, the USA version from GOG
+- 64-bit Windows
+- about 1 GB of space
+
+Unzip the kit, point it at your GOG folder and press Install campaign. Your original game is only read, never changed.
+
+The part I'm least sure about is the difficulty. If you run dry or die in the same spot five times, tell me the room, your health and what you were carrying. That's the most useful thing you can send me.
+
+And if you get stuck, I did this properly. There's [a full text guide with ASCII maps](/resident-evil-05-guide), like it's 1997.
+
+*Resident Evil and its characters belong to Capcom. This is an unofficial fan work, made by a fan.*
