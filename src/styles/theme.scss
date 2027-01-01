@@ -1019,6 +1019,11 @@ video {
     margin: 0;
   }
 
+  // The rule above outranks the spacing every block gets, so paragraphs need their own.
+  > :is(p, ul, ol, div, blockquote, table) + p {
+    margin-top: 1.25em;
+  }
+
   a {
     color: $dragon-cyan;
     text-decoration: underline;
@@ -1100,6 +1105,15 @@ video {
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: $dragon-cyan;
+  }
+
+  // A table with more columns than a phone has room for scrolls on its own.
+  .table-scroll {
+    overflow-x: auto;
+
+    table {
+      min-width: 36rem;
+    }
   }
 
   // Inline code and blocks. Prism classes below.
